@@ -135,8 +135,8 @@ function renderTypes(){
  *
  * 数据里没有 dimensions 时整个控件隐藏（其余 6 个品牌不受影响）。
  */
-const DIM_LABELS = { series: '系列', use: '用途', hair: '毛质', form: '形态', sub: '分类' };
-const DIM_KEYS = ['series', 'use', 'hair', 'form', 'sub'];
+const DIM_LABELS = { series: '系列', use: '用途', hair: '毛质', form: '形态', sub: '分类' , gem: '宝石', metal: '材质' };
+const DIM_KEYS = ['series', 'use', 'hair', 'form', 'sub', 'gem', 'metal'];
 
 /** 统计某个一级分类下的二级（key=维度, value=Map(二级 → 件数)） */
 function dimBucketsUnder(typeFilter){

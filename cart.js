@@ -43,6 +43,7 @@
     n8: 0.054,
     koyudo: 0.054,
     beautylish: 1.2,
+    graff: 1.2,
   };
 
   /** 取某个商品的人民币汇率：优先按页面（品牌），未知时按币种兜底 */
@@ -185,7 +186,7 @@
     e.body.innerHTML = rows
       + '<div class="cart-totals">' + groups
       + '<div class="cart-grand"><span>合计（人民币）</span><strong>' + fmtCny(totalCny) + '</strong></div>'
-      + '<p class="cart-note">金额按站点公布汇率折算：白凤堂/竹宝堂/竹田/永丰堂 ×0.045，熊永堂/晃佑堂 ×0.054，Beautylish ×1.2。'
+      + '<p class="cart-note">金额按站点公布汇率折算：白凤堂/竹宝堂/竹田/永丰堂 ×0.045，熊永堂/晃佑堂 ×0.054，Beautylish / Graff ×1.2。'
       + '最终以客服确认为准。</p>'
       + '</div>';
 

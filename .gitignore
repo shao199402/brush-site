@@ -47,3 +47,6 @@ data/_bl-detail*.log
 data/*.bak
 # Local mail config (contains SMTP auth code, never commit)
 data/mail-config.json
+
+# Graff: per-product HTML cache (regenerable, ~200MB)
+data/graff-cache/

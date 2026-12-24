@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Graff 格拉夫珠宝 | 笔刷商品目录</title>
+  <meta name="description" content="Graff 格拉夫珠宝商品静态目录展示页面：钻戒、项链、耳环、手链、腕表、香水等。" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./style.css?v=20261074" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="./index.html" aria-label="返回首页">
+      <span class="brand-mark">Graff 格拉夫珠宝</span>
+      <span class="brand-sub">GRAFF Catalog</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <a href="./index.html">首页</a>
+      <a href="#catalog">全部商品</a>
+    </nav>
+      <button type="button" class="js-cart-open cart-entry" aria-label="打开购物车">购物车<span class="cart-badge" id="cartBadge" hidden>0</span></button>
+  </header>
+
+  <main id="top">
+    <section class="catalog-hero">
+      <div>
+        <span class="section-kicker">GRAFF JEWELLERY PRODUCTS</span>
+        <h1>Graff 格拉夫珠宝</h1>
+        <p class="lead">根据 Graff 格拉夫中国官网公开商品页面整理的中文静态目录。包含钻戒、项链和吊坠、耳环、手链和手镯、腕表、订婚戒指、婚戒与香水等，可按品类和系列筛选。</p>
+      </div>
+      <a class="btn ghost" href="./index.html">返回首页</a>
+    </section>
+
+    <section class="catalog-section catalog-page" id="catalog">
+        <div class="catalog-toolbar" aria-label="商品筛选">
+          <div class="toolbar-searchrow">
+            <input id="catalogSearch" type="search" placeholder="搜索商品名、系列、材质…" aria-label="搜索商品" />
+            <select id="catalogSort" class="toolbar-sort" aria-label="排序方式">
+              <option value="default">综合排序</option>
+              <option value="price-asc">价格从低到高</option>
+              <option value="price-desc">价格从高到低</option>
+            </select>
+          </div>
+          <div class="toolbar-tabs" id="catalogTabs" role="tablist" aria-label="一级分类"></div>
+          <div class="toolbar-chips" id="catalogDimWrap" hidden>
+            <span class="chips-label">二级分类</span>
+            <div class="chips-scroll" id="catalogDim"></div>
+          </div>
+          <div class="toolbar-meta"><span id="catalogCount">正在载入商品…</span></div>
+        </div>
+      <div id="catalogGrid" class="catalog-grid"></div>
+      <button id="loadMore" class="btn ghost load-more" type="button">加载更多</button>
+    </section>
+
+    <div class="product-modal" id="productModal" hidden>
+      <div class="modal-panel" role="dialog" aria-modal="true" aria-label="商品详情">
+        <button class="modal-close" id="modalClose" type="button" aria-label="关闭商品详情">×</button>
+        <div id="modalBody" class="modal-body"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Graff 格拉夫珠宝商品目录</strong>
+      <p>纯前端静态展示页面 · 商品列表 · 商品详情弹窗</p>
+    </div>
+    <p class="credit">商品文字、图片与价格来自公开商品页面，仅用于页面参考展示。</p>
+  </footer>
+  <script src="./graff-data.js?v=0"></script>
+  <script src="./site-config.js?v=20261074"></script>
+  <script src="./cart.js?v=20261074"></script>
+  <script src="./catalog.js?v=20261074"></script>
+
+<div class="cart-overlay" id="cartOverlay" hidden></div>
+<aside class="cart-drawer" id="cartDrawer" hidden aria-label="购物车" aria-live="polite">
+  <header class="cart-head">
+    <h2>购物车 <span class="cart-head-count" id="cartDrawerCount">0</span></h2>
+    <button type="button" class="cart-close" id="cartClose" aria-label="关闭购物车">&times;</button>
+  </header>
+  <div class="cart-body" id="cartBody"></div>
+  <footer class="cart-foot" id="cartFoot"></footer>
+</aside>
+</body>
+</html>
